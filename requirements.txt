@@ -1,0 +1,10 @@
+# Packages the notebooks and the script import. Versions are not pinned.
+numpy
+scipy
+pandas
+matplotlib
+mne
+wfdb
+resampy
+yasa
+notebook
