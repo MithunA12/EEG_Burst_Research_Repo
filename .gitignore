@@ -1,0 +1,13 @@
+# Derived arrays and exports
+EEG_Burst_Research/output_dir/
+*.npy
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and macOS
+.vscode/
+.DS_Store
